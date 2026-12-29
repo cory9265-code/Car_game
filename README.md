@@ -1,4 +1,4 @@
-# 試車場計時賽 Show Time
+# Show Time
 
 在瀏覽器裡就能玩的 3D 高速環道計時賽。不用安裝，電腦和手機都能開。
 
@@ -79,6 +79,7 @@
 - "[(FREE) Porsche 911 Carrera 4S](https://sketchfab.com/3d-models/free-porsche-911-carrera-4s-d01b254483794de3819786d93e0e1ebf)" by Karol Miklas，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)（已簡化並加上車內；修改後的模型同樣以 CC BY-SA 4.0 授權）
 - "[2026 McLaren MCL40](https://sketchfab.com/3d-models/2026-mclaren-mcl40-96214ad5624f42a0861f77008f8d29e7)" by Dave Love，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)（已簡化，移除防護桿）
 - 草地與路面材質：[ambientCG](https://ambientcg.com/)（CC0）
+- 標題字體：[Zen Dots](https://fonts.google.com/specimen/Zen+Dots)（SIL OFL 1.1）
 - 3D 引擎：[three.js](https://threejs.org/)（MIT）
 
 賽道是程式產生的虛構場地。本作品為非官方作品，與上述汽車品牌沒有關係。車輛的動力與操控為模擬值，聲音由程式即時合成，不是實車錄音。
